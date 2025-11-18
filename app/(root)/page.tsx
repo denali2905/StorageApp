@@ -15,6 +15,8 @@ export default async function Home({searchParams}: {searchParams: Promise< { que
 
     const session = await auth();
 
+
+
   return (
       <>
         <section className="pink_container">
